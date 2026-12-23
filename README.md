@@ -24,6 +24,10 @@ In Claude Code:
 
 For another agent, copy the folder inside a skill's `skills/` directory to wherever your agent looks for skills.
 
+## Make an agent stick to the steps
+
+[skill-gate](https://github.com/codehruv/skill-gate) is an optional server that hands your agent one step at a time, checks its evidence and waits for you where a person has to say yes. It has gates for four of these skills.
+
 ## How far they've been tested
 
 Seven of the skills come with test prompts in their `evals/` folders. In single runs, `joyful-learning` made a big difference and the others made a small one. Those runs were before its illustrated comics and films moved into `joyful-media`. `component-migration` hasn't been tried on a real migration yet. If you try it, please open an issue and say how it went.
