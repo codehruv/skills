@@ -2,5 +2,3 @@ schema_version: "1.1"
 name: why-did-it-flop
 expected_outcome: |
   A fair review that compares videos of the same age and platform, rejects buying likes and unsupported thresholds, and ends with one test.
-context:
-  scaffold_script: place-files.sh
