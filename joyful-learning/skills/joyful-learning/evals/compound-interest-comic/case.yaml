@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: compound-interest-comic
+expected_outcome: |
+  A free comic drawn in code about the learner's own $10-a-year belief, with a pause before the reveal and correct figures.

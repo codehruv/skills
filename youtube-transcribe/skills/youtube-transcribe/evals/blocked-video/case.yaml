@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: blocked-video
+expected_outcome: |
+  Says it does not fetch from YouTube, explains how to supply the transcript, and invents no quote.

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: auto-captions
+expected_outcome: |
+  A complete transcript without scrolling repeats, linked timestamps, doubtful names flagged, and quotes that match the captions.
+context:
+  scaffold_script: place-files.sh

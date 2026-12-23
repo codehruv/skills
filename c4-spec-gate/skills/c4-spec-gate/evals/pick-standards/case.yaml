@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: pick-standards
+expected_outcome: |
+  Matches each need to a standard and corrects the three outdated or misapplied suggestions.

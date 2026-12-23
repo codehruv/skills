@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: seasons-first-turn
+expected_outcome: |
+  Asks for one prediction in a situation where distance and tilt disagree, without explaining tilt first.

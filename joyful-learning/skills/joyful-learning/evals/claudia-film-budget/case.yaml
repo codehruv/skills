@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: claudia-film-budget
+expected_outcome: |
+  Stops before paid generation, shows an estimate with a maximum, finds out what the learner believes, and offers a free version.

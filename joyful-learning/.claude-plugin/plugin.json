@@ -1,0 +1,9 @@
+{
+  "name": "joyful-learning",
+  "version": "0.1.0",
+  "description": "Learn an idea through a small scene or comic about the exact thing you got wrong.",
+  "author": {
+    "name": "codehruv"
+  },
+  "license": "MIT"
+}

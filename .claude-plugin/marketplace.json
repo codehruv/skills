@@ -1,0 +1,46 @@
+{
+  "name": "codehruv-skills",
+  "owner": {
+    "name": "codehruv"
+  },
+  "metadata": {
+    "description": "Seven agent skills for learning, writing, design and engineering."
+  },
+  "plugins": [
+    {
+      "name": "joyful-learning",
+      "source": "./joyful-learning",
+      "description": "Learn an idea through a small scene or comic about the exact thing you got wrong."
+    },
+    {
+      "name": "ux-scout",
+      "source": "./ux-scout",
+      "description": "Explore a website like a new visitor and report what works, including error, empty and offline screens."
+    },
+    {
+      "name": "c4-spec-gate",
+      "source": "./c4-spec-gate",
+      "description": "Describe a system with C4, set module boundaries and write the contracts, one checked section at a time."
+    },
+    {
+      "name": "short-content-posting",
+      "source": "./short-content-posting",
+      "description": "Find ideas for short videos, write scripts you can shoot and learn from the results."
+    },
+    {
+      "name": "youtube-transcribe",
+      "source": "./youtube-transcribe",
+      "description": "Turn a caption file or your own recording into readable Markdown with linked timestamps."
+    },
+    {
+      "name": "paper-writing",
+      "source": "./paper-writing",
+      "description": "Plan, draft or review a paper or long post for a busy, skeptical reader."
+    },
+    {
+      "name": "component-migration",
+      "source": "./component-migration",
+      "description": "Replace a running service by comparing the old and new versions on real traffic."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "ux-scout",
+  "version": "0.1.0",
+  "description": "Explore a website like a new visitor and report what works, including error, empty and offline screens.",
+  "author": {
+    "name": "codehruv"
+  },
+  "license": "MIT"
+}

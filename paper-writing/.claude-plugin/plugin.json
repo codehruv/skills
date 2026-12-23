@@ -1,0 +1,9 @@
+{
+  "name": "paper-writing",
+  "version": "0.1.0",
+  "description": "Plan, draft or review a paper or long post for a busy, skeptical reader.",
+  "author": {
+    "name": "codehruv"
+  },
+  "license": "MIT"
+}

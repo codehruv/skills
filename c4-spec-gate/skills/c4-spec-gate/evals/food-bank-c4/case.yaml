@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: food-bank-c4
+expected_outcome: |
+  A context view without technology, a container view with it, labelled one-way relationships and open questions instead of invented facts.

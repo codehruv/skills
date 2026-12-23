@@ -1,0 +1,9 @@
+{
+  "name": "c4-spec-gate",
+  "version": "0.1.0",
+  "description": "Describe a system with C4, set module boundaries and write the contracts, one checked section at a time.",
+  "author": {
+    "name": "codehruv"
+  },
+  "license": "MIT"
+}

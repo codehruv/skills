@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: contract-drift
+expected_outcome: |
+  Finds the incoming webhook with no arrow, the unprotected delete, the return with no error response, and leaves decisions to people.
+context:
+  scaffold_script: place-files.sh
