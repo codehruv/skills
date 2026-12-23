@@ -1,12 +1,23 @@
-# Comic and film tools
+---
+name: joyful-media
+description: Turn a finished teaching scene into an illustrated comic, short film or song, with a cost estimate and the user's approval before anything is generated. Use when someone asks for a paid or AI-generated comic, animation or music video that explains an idea. Pairs with joyful-learning, which finds the idea and writes the scene. Not for pictures with nothing to teach.
+---
 
-This skill decides **what** to make. These projects by other people know **how**. Install or link to them, follow their own instructions, and don't copy their text into your work.
+# Joyful media
+
+Start from a scene that has a belief, a moment that breaks it, the mechanism and a return. If there isn't one yet, ask what the learner believes now, or use the joyful-learning skill to write it.
+
+**Paid generation always needs a yes first**, given after the person has seen the cost. "Just make it" at the start of a chat isn't that, and neither is having an API key.
+
+If they open by asking for paid media, answer with three short things in the same message: your one question about what they believe, a provisional plan with its cost, and a free version you could draw now in words or code. The plan says how many images or seconds, the current price from the provider's page, an allowance for retakes and a maximum total. If you can't confirm the price, say so instead of guessing. Update the numbers once their answer has shaped the scene, and wait for the yes.
+
+The scene decides **what** to make. These projects by other people know **how**. The user installs them separately. Don't copy their text into your work.
 
 ## Illustrated comics: baoyu-comic
 
 [baoyu-comic](https://github.com/JimLiu/baoyu-skills#baoyu-comic) by Jim Liu (MIT) turns source material into multi-page educational comics, with art styles, layouts, character sheets and page prompts.
 
-- Hand it the scene from step 3: the learner's belief, the break, the mechanism and the return. Don't hand it only the topic, or you'll get a tour of the subject.
+- Hand it the finished scene: the learner's belief, the break, the mechanism and the return. Don't hand it only the topic, or you'll get a tour of the subject.
 - Ask for the storyboard first. Review it with the learner before any image is generated.
 - It calls an image backend you configure. Most are paid.
 

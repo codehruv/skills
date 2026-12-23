@@ -1,6 +1,6 @@
 ---
 name: joyful-learning
-description: Teach one idea at a time by finding out what the learner believes, having them predict, then making a small scene, comic or video about the exact thing they got wrong, and checking recall days later. Use whenever someone wants to learn, understand or remember a topic and would enjoy it more than a lecture, including "teach me", "make a comic that explains", "help this finally stick", "explain it with a story" or teaching a child or a team. Not for quick factual questions, or for illustration with no learner in mind.
+description: Teach one idea at a time by finding out what the learner believes, having them predict, then making a small scene or hand-drawn comic page about the exact thing they got wrong, and checking recall days later. Use whenever someone wants to learn, understand or remember a topic and would enjoy it more than a lecture, including "teach me", "make a comic that explains", "help this finally stick", "explain it with a story" or teaching a child or a team. Not for quick factual questions, or for illustration with no learner in mind.
 ---
 
 # Joyful learning
@@ -45,20 +45,14 @@ Check every fact before you draw it, since a memorable mistake is worse than a d
 
 **Use the lightest format that shows the break:**
 
-| Format | Good for | Cost |
-|---|---|---|
-| A few lines of story or a text sketch | Most ideas in a live chat | None |
-| A comic page drawn in code, from [assets/comic.html](assets/comic.html) | Mechanisms, comparisons, something to keep | None |
-| An illustrated comic from an image model | Mood, characters, a series | Usually paid |
-| A short film or song | Motion, rhythm, a big payoff | Paid, often several takes |
-
-Read [references/media.md](references/media.md) before using an image, video or music model. It covers the comic and film tools this skill works with, and their credits.
+| Format | Good for |
+|---|---|
+| A few lines of story or a text sketch | Most ideas in a live chat |
+| A comic page drawn in code, from [assets/comic.html](assets/comic.html) | Mechanisms, comparisons, something to keep |
 
 When you hand it over, ask for their guess at the break and stop there. Leave the answer for them to open. Mention that you'd like to check it again in a few days.
 
-**Paid generation always needs a yes first**, given after the person has seen the cost. "Just make it" at the start of a chat isn't that, and neither is having an API key.
-
-If they open by asking for paid media, answer with three short things in the same message: your one question about what they believe, a provisional plan with its cost, and the free version you could make now. The plan says how many images or seconds, the current price from the provider's page, an allowance for retakes and a maximum total. If you can't confirm the price, say so instead of guessing. Update the numbers once their answer has shaped the scene, and wait for the yes.
+This skill draws with words and code only. If they ask for an illustrated comic, a film or a song, say so, then ask your one question about what they believe and offer the version you can make now.
 
 ## 4. Have them explain it back
 

@@ -1,9 +1,12 @@
 {
   "name": "paper-writing",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Plan, draft or review a paper or long post for a busy, skeptical reader.",
   "author": {
     "name": "codehruv"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "homepage": "https://github.com/codehruv/skills/tree/main/paper-writing",
+  "repository": "https://github.com/codehruv/skills"
 }

@@ -4,13 +4,18 @@
     "name": "codehruv"
   },
   "metadata": {
-    "description": "Seven agent skills for learning, writing, design and engineering."
+    "description": "Agent skills for learning, writing, design and engineering."
   },
   "plugins": [
     {
       "name": "joyful-learning",
       "source": "./joyful-learning",
-      "description": "Learn an idea through a small scene or comic about the exact thing you got wrong."
+      "description": "Learn an idea through a small scene or comic page about the exact thing you got wrong."
+    },
+    {
+      "name": "joyful-media",
+      "source": "./joyful-media",
+      "description": "Turn a teaching scene into an illustrated comic, film or song, with a price and your yes first."
     },
     {
       "name": "ux-scout",

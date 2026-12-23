@@ -1,9 +1,12 @@
 {
   "name": "ux-scout",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Explore a website like a new visitor and report what works, including error, empty and offline screens.",
   "author": {
     "name": "codehruv"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "homepage": "https://github.com/codehruv/skills/tree/main/ux-scout",
+  "repository": "https://github.com/codehruv/skills"
 }

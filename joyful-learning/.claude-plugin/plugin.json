@@ -1,9 +1,12 @@
 {
   "name": "joyful-learning",
-  "version": "0.1.0",
-  "description": "Learn an idea through a small scene or comic about the exact thing you got wrong.",
+  "version": "0.1.1",
+  "description": "Learn an idea through a small scene or comic page about the exact thing you got wrong.",
   "author": {
     "name": "codehruv"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "homepage": "https://github.com/codehruv/skills/tree/main/joyful-learning",
+  "repository": "https://github.com/codehruv/skills"
 }

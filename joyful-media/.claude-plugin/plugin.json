@@ -1,0 +1,12 @@
+{
+  "name": "joyful-media",
+  "version": "0.1.0",
+  "description": "Turn a teaching scene into an illustrated comic, film or song, with a price and your yes first.",
+  "author": {
+    "name": "codehruv"
+  },
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "homepage": "https://github.com/codehruv/skills/tree/main/joyful-media",
+  "repository": "https://github.com/codehruv/skills"
+}

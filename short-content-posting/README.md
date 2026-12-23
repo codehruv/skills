@@ -6,4 +6,10 @@ It helps you find ideas worth filming, write scripts you can shoot, plan a pace 
 
 Try: *"Use short-content-posting to turn these three customer questions into 30-second scripts for my bike repair shop."*
 
+```
+/plugin install short-content-posting --marketplace codehruv/skills
+```
+
 It won't promise a viral hit, fake engagement or get around platform rules.
+
+Questions or problems? [Open an issue](https://github.com/codehruv/skills/issues).

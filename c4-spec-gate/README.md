@@ -8,6 +8,12 @@ It also has a short guide to [the standards worth knowing](skills/c4-spec-gate/r
 
 Try: *"Use c4-spec-gate to check whether architecture.md and openapi.json agree."*
 
+```
+/plugin install c4-spec-gate --marketplace codehruv/skills
+```
+
 The script needs Python 3.10 or later and nothing else. It never uses the network.
 
 The C4 model is by Simon Brown. This project isn't affiliated with him or with any standards body.
+
+Questions or problems? [Open an issue](https://github.com/codehruv/skills/issues).

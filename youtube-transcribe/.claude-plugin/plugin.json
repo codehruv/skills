@@ -1,9 +1,12 @@
 {
   "name": "youtube-transcribe",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Turn a caption file or your own recording into readable Markdown with linked timestamps.",
   "author": {
     "name": "codehruv"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "homepage": "https://github.com/codehruv/skills/tree/main/youtube-transcribe",
+  "repository": "https://github.com/codehruv/skills"
 }

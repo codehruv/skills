@@ -8,4 +8,10 @@ It's for your own site, or one whose owner has agreed. It won't submit real form
 
 Try: *"Use ux-scout on our staging site. Walk through finding and booking a room, then show me what happens when search fails."*
 
+```
+/plugin install ux-scout --marketplace codehruv/skills
+```
+
 You need a browser your agent can control. The fault helper works with [Playwright](https://playwright.dev/), and the report builder needs Python 3.
+
+Questions or problems? [Open an issue](https://github.com/codehruv/skills/issues).

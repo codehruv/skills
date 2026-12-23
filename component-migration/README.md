@@ -8,4 +8,10 @@ Use it for a language rewrite, a gateway swap or a library replacement. It needs
 
 Try: *"Use component-migration to plan replacing our Python billing service with the new Go one. Start with the read-only endpoints."*
 
+```
+/plugin install component-migration --marketplace codehruv/skills
+```
+
 Based on the method in Anthropic's [Messages API migration report](https://www.anthropic.com/research/migrating-api-to-rust). Not affiliated with Anthropic.
+
+Questions or problems? [Open an issue](https://github.com/codehruv/skills/issues).

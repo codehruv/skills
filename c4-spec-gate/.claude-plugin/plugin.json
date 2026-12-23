@@ -1,9 +1,12 @@
 {
   "name": "c4-spec-gate",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Describe a system with C4, set module boundaries and write the contracts, one checked section at a time.",
   "author": {
     "name": "codehruv"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "homepage": "https://github.com/codehruv/skills/tree/main/c4-spec-gate",
+  "repository": "https://github.com/codehruv/skills"
 }

@@ -1,9 +1,12 @@
 {
   "name": "component-migration",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Replace a running service by comparing the old and new versions on real traffic.",
   "author": {
     "name": "codehruv"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "homepage": "https://github.com/codehruv/skills/tree/main/component-migration",
+  "repository": "https://github.com/codehruv/skills"
 }
