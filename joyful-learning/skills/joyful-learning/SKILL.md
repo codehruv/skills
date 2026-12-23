@@ -48,7 +48,16 @@ Check every fact before you draw it, since a memorable mistake is worse than a d
 | Format | Good for |
 |---|---|
 | A few lines of story or a text sketch | Most ideas in a live chat |
-| A comic page drawn in code, from [assets/comic.html](assets/comic.html) | Mechanisms, comparisons, something to keep |
+| A comic page drawn in code, as described below | Mechanisms, comparisons, something to keep |
+
+**A comic page** is one HTML file that opens anywhere, with no scripts and nothing loaded from the web:
+
+- Four panels: the belief in the learner's words, acting on it, the break, then the mechanism back where the story started. Put two in a row on a wide screen, never four, and one on a phone.
+- Draw each panel as inline SVG with thick ink lines and one accent color, kept for the detail that matters. Give each drawing a text description.
+- Put the words in captions under the panels, one or two short lines each. Inside a drawing, use only a few large labels with clear space around them.
+- Fold the last panel shut with a native `details` element, labelled "Say your guess out loud, then open this panel".
+- Finish with a new case to try, and no answer.
+- Use colors that stay readable in light and dark.
 
 When you hand it over, ask for their guess at the break and stop there. Leave the answer for them to open. Mention that you'd like to check it again in a few days.
 
